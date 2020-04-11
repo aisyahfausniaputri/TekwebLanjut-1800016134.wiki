@@ -1,6 +1,9 @@
 NAMA : AISYAH FAUSNIA PUTRI
+
 NIM : 1800016134
+
 KELAS PRAK : D
+
 KELAS TEORI : C
 
 1. Pertama, buat folder buku-alamat via cmd/terminal ng new buku-alamat jika sudah tunggu selesai 
